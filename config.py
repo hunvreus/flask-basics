@@ -19,5 +19,8 @@ class Config(object):
     MAIL_SENDER_EMAIL = os.environ.get('MAIL_SENDER_EMAIL') or 'noreply@example.com'
     MAIL_LOGO = os.environ.get('MAIL_LOGO') or '/assets/logo/logo-72x72.png'
     MAIL_FOOTER = os.environ.get('MAIL_FOOTER')
+    EMAIL_PROVIDER = os.environ.get('EMAIL_PROVIDER')
     RESEND_API_KEY = os.environ.get('RESEND_API_KEY')
+    SEQUENZY_API_KEY = os.environ.get('SEQUENZY_API_KEY')
+    SEQUENZY_API_URL = os.environ.get('SEQUENZY_API_URL')
     TEMPLATES_AUTO_RELOAD = os.environ.get('TEMPLATES_AUTO_RELOAD') or False
